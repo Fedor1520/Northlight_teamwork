@@ -1,1 +1,17 @@
-
+:root{
+    --primarydark-color:#0b3a5b;
+    --primary-color:#1565a8;
+    --primarylight-color:#6fa8dc;
+    --secondarydark-color:#a9d4ea;
+    --secondary-color:#d6eef9;
+    --secondarylight-color:#eef7fc;
+    --accentdark-color:#0e7a55;
+    --accent-color:#2bd99f;
+    --accentlight-color:#d9f8ec;
+    --accentalert-color:#c8344b;
+    --accentlight-color:#fce3e7;
+    --neutral_ink-color:#0f2a3f;
+    --neutral_muted-color:#4a6578;
+    --neutral_snow-color:#f6fafc;
+    --neutral_white-color:white;
+}
