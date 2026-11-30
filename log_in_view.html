@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Defines the character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
+    <title>Northlight Login</title>
+
+    <!-- Connects the existing global CSS file containing color variables -->
+    <link rel="stylesheet" href="northlight.css">
+
+    <!-- Connects the CSS file specifically for the login page -->
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <!-- MAIN CONTAINER: Contains the complete login page -->
+    <main class="login-container">
+
+
+        <!-- LEFT SECTION: Brand panel containing logo and welcome message -->
+        <section class="brand-section">
+
+            <!-- LOGO CONTAINER: Holds the logo icon and company name -->
+            <div class="logo">
+
+                <!-- LOGO ICON: The small green square icon -->
+                <div class="logo-icon">
+                    ∿
+                </div>
+
+                <!-- BRAND NAME: Displays the company name -->
+                <h2>Northlight</h2>
+
+            </div>
+
+
+            <!-- BRAND CONTENT: Contains the main slogan and description -->
+            <div class="brand-content">
+
+                <!-- MAIN SLOGAN -->
+                <h1>
+                    Conversations,<br>
+                    clear as ice.
+                </h1>
+
+                <!-- BRAND DESCRIPTION -->
+                <p>
+                    Channels, groups and direct messages in one calm,
+                    focused place for your crew.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SECTION: Contains the login form -->
+        <section class="login-section">
+
+
+            <!-- LOGIN FORM: Contains all login-related elements -->
+            <form class="login-form">
+
+
+                <!-- LOGIN HEADING -->
+                <h1>Welcome back</h1>
+
+                <!-- LOGIN SUBTITLE -->
+                <p class="subtitle">
+                    Sign in to continue to Northlight.
+                </p>
+
+
+                <!-- EMAIL FIELD CONTAINER -->
+                <div class="form-group">
+
+                    <!-- Label describing the email input -->
+                    <label for="email">Email</label>
+
+                    <!-- Email input field -->
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD FIELD CONTAINER -->
+                <div class="form-group">
+
+                    <!-- Label describing the password input -->
+                    <label for="password">Password</label>
+
+
+                    <!-- PASSWORD CONTAINER: Holds the input and eye button -->
+                    <div class="password-container">
+
+                        <!-- Password input field -->
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                        >
+
+                        <!-- BUTTON: Used for the future show/hide password functionality -->
+                        <button
+                            type="button"
+                            class="password-toggle"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORM OPTIONS: Contains remember-me checkbox and forgot password link -->
+                <div class="form-options">
+
+
+                    <!-- REMEMBER ME OPTION -->
+                    <label class="remember-me">
+
+                        <!-- Checkbox -->
+                        <input type="checkbox" checked>
+
+                        <!-- Checkbox text -->
+                        <span>Keep me signed in</span>
+
+                    </label>
+
+
+                    <!-- FORGOT PASSWORD LINK -->
+                    <a href="#">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+
+                <!-- SIGN IN BUTTON: Main login button -->
+                <button
+                    type="submit"
+                    class="sign-in-button"
+                >
+                    Sign in
+                </button>
+
+
+                <!-- DIVIDER: Separates normal login from SSO login -->
+                <div class="divider">
+
+                    <!-- Text displayed between divider lines -->
+                    <span>or</span>
+
+                </div>
+
+
+                <!-- SSO BUTTON: Single sign-on login option -->
+                <button
+                    type="button"
+                    class="sso-button"
+                >
+                    Continue with single sign-on
+                </button>
+
+
+                <!-- CREATE ACCOUNT SECTION -->
+                <p class="create-account">
+
+                    <!-- Text -->
+                    New to Northlight?
+
+                    <!-- Create account link -->
+                    <a href="#">
+                        Create an account
+                    </a>
+
+                </p>
+
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
