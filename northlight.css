@@ -15,3 +15,65 @@
     --neutral_snow-color:#f6fafc;
     --neutral_white-color:white;
 }
+.whole{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    width: 100%;
+    height: 790px;
+}
+#channels{
+    display: flex;
+    background-color: var(--secondarylight-color);
+    width: 18%;
+    border: 1px solid black;
+}
+#chat{
+    display: flex;
+    background-color: var(--neutral_snow-color);
+    width: 60%;
+    border: 1px solid black;
+}
+#members{
+    display: flex;
+    background-color: var(--neutral_snow-color);
+    width: 18%;
+    border: 1px solid black;
+}
+#leftbar{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--primarydark-color);
+    width: 4%;
+    border: 1px solid black;
+    padding: 3px;
+    align-items: center;
+}
+.left_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--neutral_snow-color);
+    width: 45px;
+    height: 45px;
+    border-radius: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--neutral_white-color);
+    font-size: large;
+    margin: 8px;
+}
+#line{height: 1px; width: 80%; background-color: var(--neutral_muted-color);}
+.squiggle{background-color: var(--accent-color);
+color:black;
+margin-bottom: 8px;
+font-size: xx-large;}
+.NH{color:black;}
+.DS{background-color: var(--neutral_ink-color);}
+.PO{background-color: var(--accentdark-color);}
+.plus{background-color: transparent;
+color:black;
+font-size: xx-large;
+border: 3px dashed;
+border-radius: 50px;}
