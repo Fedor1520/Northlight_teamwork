@@ -77,3 +77,310 @@ color:black;
 font-size: xx-large;
 border: 3px dashed;
 border-radius: 50px;}
+/* =====================================================
+   1. MAIN LOGIN CONTAINER
+   HTML: <main class="login-container">
+
+   Creates the two-column layout.
+   Left side = branding
+   Right side = login form
+   ===================================================== */
+
+.login-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   2. LEFT BRAND SECTION
+   HTML: <section class="brand-section">
+
+   Uses the existing dark primary colour.
+   ===================================================== */
+
+.brand-section {
+    background: var(--primarydark-color);
+    color: var(--neutral_white-color);
+    padding: 40px;
+}
+
+
+/* =====================================================
+   3. LEFT SECTION GRADIENT
+
+   Uses only existing Northlight colours.
+
+   Dark blue -> primary blue -> light blue
+   ===================================================== */
+
+.brand-section {
+    background: linear-gradient(
+        to bottom,
+        var(--primarydark-color),
+        var(--primary-color),
+        var(--primarylight-color),
+        var(--secondary-color)
+    );
+}
+
+
+/* =====================================================
+   4. LOGO CONTAINER
+   HTML: <div class="logo">
+
+   Places logo icon and Northlight text together.
+   ===================================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* =====================================================
+   5. LOGO ICON
+   HTML: <div class="logo-icon">
+
+   Uses existing accent colour.
+   ===================================================== */
+
+.logo-icon {
+    background: var(--accent-color);
+    color: var(--primarydark-color);
+    width: 40px;
+    height: 40px;
+}
+
+
+/* =====================================================
+   6. BRAND CONTENT
+   HTML: <div class="brand-content">
+
+   Contains the slogan and description.
+   ===================================================== */
+
+.brand-content {
+    margin-top: 300px;
+}
+
+
+/* =====================================================
+   7. BRAND SLOGAN
+   HTML: .brand-content h1
+
+   ===================================================== */
+
+.brand-content h1 {
+    color: var(--neutral_white-color);
+}
+
+
+/* =====================================================
+   8. BRAND DESCRIPTION
+   HTML: .brand-content p
+
+   Uses existing secondary light colour.
+   ===================================================== */
+
+.brand-content p {
+    color: var(--secondarylight-color);
+}
+
+
+/* =====================================================
+   9. RIGHT LOGIN SECTION
+   HTML: <section class="login-section">
+
+   Uses existing white colour.
+   ===================================================== */
+
+.login-section {
+    background: var(--neutral_white-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+
+/* =====================================================
+   10. LOGIN FORM
+   HTML: <form class="login-form">
+
+   Controls form width.
+   ===================================================== */
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+}
+
+
+/* =====================================================
+   11. SUBTITLE
+   HTML: <p class="subtitle">
+
+   Uses existing muted text colour.
+   ===================================================== */
+
+.subtitle {
+    color: var(--neutral_muted-color);
+}
+
+
+/* =====================================================
+   12. FORM GROUP
+   HTML: <div class="form-group">
+
+   Separates email and password fields.
+   ===================================================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================================
+   13. INPUT FIELDS
+   HTML: email and password inputs
+
+   ===================================================== */
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+}
+
+
+/* =====================================================
+   14. PASSWORD CONTAINER
+   HTML: <div class="password-container">
+
+   ===================================================== */
+
+.password-container {
+    position: relative;
+}
+
+
+/* =====================================================
+   15. PASSWORD TOGGLE
+   HTML: <button class="password-toggle">
+
+   ===================================================== */
+
+.password-toggle {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+/* =====================================================
+   16. FORM OPTIONS
+   HTML: <div class="form-options">
+
+   ===================================================== */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* =====================================================
+   17. REMEMBER ME
+   HTML: <label class="remember-me">
+
+   ===================================================== */
+
+.remember-me {
+    display: flex;
+    align-items: center;
+}
+
+
+/* =====================================================
+   18. SIGN IN BUTTON
+   HTML: <button class="sign-in-button">
+
+   Uses the existing primary blue.
+   ===================================================== */
+
+.sign-in-button {
+    width: 100%;
+    background: var(--primary-color);
+    color: var(--neutral_white-color);
+}
+
+
+/* =====================================================
+   19. DIVIDER
+   HTML: <div class="divider">
+
+   ===================================================== */
+
+.divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================================================
+   20. SINGLE SIGN-ON BUTTON
+   HTML: <button class="sso-button">
+
+   ===================================================== */
+
+.sso-button {
+    width: 100%;
+    background: var(--neutral_white-color);
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   21. CREATE ACCOUNT
+   HTML: <p class="create-account">
+
+   ===================================================== */
+
+.create-account {
+    text-align: center;
+}
+
+
+/* =====================================================
+   22. LINKS
+   HTML: Forgot password and Create account
+
+   Uses the existing primary blue.
+   ===================================================== */
+
+a {
+    color: var(--primary-color);
+}
+
+
+/* =====================================================
+   23. RESPONSIVE DESIGN
+   On smaller screens, sections stack vertically.
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-content {
+        margin-top: 80px;
+    }
+
+}
